@@ -1,5 +1,4 @@
 import * as THREE from 'three';
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { buildStationAndRocket } from './world-station.js';
 
 export const FLOOR_Y = 0.14;
@@ -209,8 +208,7 @@ export function createWorld(renderer, T) {
     scene.add(m);
   }
 
-  const __stationAndRocket = buildStationAndRocket({ T, FLOOR_Y, PAD, ROCKET_POINT, addCollider, cloneTex, regTex, scene, terrainHeight });
-  const { beaconGlow, beaconMat, mascot, rocket, rocketBeaconGlow, rocketBeaconMat, rocketMarker, station, termMarker } = __stationAndRocket;
+  const { beaconGlow, beaconMat, mascot, rocket, rocketBeaconGlow, rocketBeaconMat, rocketMarker, station, termMarker } = buildStationAndRocket({ T, FLOOR_Y, PAD, ROCKET_POINT, addCollider, cloneTex, regTex, scene, terrainHeight });
   // -------------------------------------------------------------------------
   // Asteroids + surface crystals + boulders
   // -------------------------------------------------------------------------
@@ -559,7 +557,6 @@ export function createWorld(renderer, T) {
   // Update + quality
   // -------------------------------------------------------------------------
   let elapsed = 0;
-  const _tmp = new THREE.Vector3();
 
   const update = (dt, t, playerPos, mode) => {
     elapsed = t;
