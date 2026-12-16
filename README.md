@@ -4,6 +4,8 @@
 
 **Spielen:** https://luistico12.github.io/no-asteroids/
 
+Läuft im Desktop-Browser mit Tastatur und Maus.
+
 ## Steuerung
 
 - `WASD` – Laufen
@@ -25,4 +27,4 @@ npm run dev      # http://localhost:3003
 npm run build    # Produktion in dist/
 ```
 
-Der Build nutzt relative Pfade (`base: './'`) und laeuft auf GitHub Pages unter `/no-asteroids/`.
+Der Build nutzt relative Pfade (`base: './'`) und läuft auf GitHub Pages unter `/no-asteroids/`.
